@@ -1,0 +1,48 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+
+ }
+ body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: antiquewhite;
+ }
+ .box{
+    display: flex;
+    gap: 20px;
+    flex-shrink:10px
+
+ }
+ .card{
+    width: 250px;
+    padding: 20px;
+    border-radius:8px;
+    color: white;
+    text-align: center;
+ }
+ .sedan{
+    background-color: orangered;
+ }
+ .suv{
+    background-color:rgb(16, 16, 177);
+ }
+ .luxury {
+    background-color: rgb(1, 24, 24);
+ }
+.button{
+    background-color: white;
+    color: black;
+    border: none;
+    padding: auto;
+    font-weight: bold;
+    /* cursor: pointer; */
+
+}
+buttonover{
+    background-color: #dddd;
+}

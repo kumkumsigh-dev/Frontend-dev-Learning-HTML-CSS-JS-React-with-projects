@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            height: 400px;
+            width: 400px;
+            border: 1px solid black;
+
+            display: flex;
+            flex-direction: column;
+        }
+
+        .box-1 {
+            flex: 1;
+            border: 1px solid black;
+        }
+
+        .box-2 {
+            flex: 2;
+            border: 1px solid black;
+
+            display: flex;
+        }
+
+        .box-21 {
+            flex: 1;
+            border: 1px solid black;
+
+            display: flex;
+            flex-direction: column;
+        }
+
+        .box-22 {
+            flex: 1;
+            border: 1px solid black;
+        }
+
+        .box-211 {
+            flex: 1;
+            border: 1px solid black;
+        }
+
+        .box-212 {
+            flex
+            border: 1px solid black;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box">
+        <div class="box-1"></div>
+        <div class="box-2">
+            <div class="box-21">
+                <div class="box-211"></div>
+                <div class="box-212"></div>
+            </div>
+            <div class="box-22"></div>
+        </div>
+    </div>
+</body>
+
+</html>

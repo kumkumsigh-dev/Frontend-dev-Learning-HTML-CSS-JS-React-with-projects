@@ -1,0 +1,35 @@
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: bisque;
+}
+
+.card {
+
+    background-color: rgb(49, 49, 79);
+    border: 2px solid black;
+    width: 250px;
+    height: 300px;
+    margin: 200px;
+    padding: 20px;
+
+    justify-content: center;
+}
+
+h1 {
+    color: orange;
+
+}
+
+input {
+    border-radius: 2px;
+    background-color: rgb(80, 80, 223);
+    color: white;
+
+}
+
+button {
+    background-color: orange;
+}

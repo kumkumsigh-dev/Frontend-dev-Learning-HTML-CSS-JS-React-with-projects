@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  font-family: Arial, sans-serif;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  display: flex;
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.profile-card {
+  padding: 20px;
+  width: 300px;
+  text-align: center;
+  color: white;
+}
+
+.left {
+  background: linear-gradient(to bottom right, #ff4b5c, #ff6f61);
+}
+
+.right {
+  background: linear-gradient(to bottom right, #00c6ff, #0072ff);
+  text-align: left;
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.pink {
+  color: #ff4b5c;
+}
+
+.yellow {
+  color: #ffd700;
+}
+
+.footer {
+  margin-top: 20px;
+  font-size: 0.9em;
+}
+
+.heart {
+  color: red;
+}

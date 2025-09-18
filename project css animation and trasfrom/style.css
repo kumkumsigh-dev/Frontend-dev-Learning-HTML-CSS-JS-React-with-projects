@@ -1,0 +1,60 @@
+body {
+  margin: 0;
+  display: flex;
+  height: 100vh;
+  justify-content: center;
+  align-items: center;
+  background: #e3dfdf;
+}
+
+.slider-container {
+  width: 300px;
+  height: 200px;
+  perspective: 1000px;
+}
+
+.slider {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d;
+  animation: rotate 20s infinite linear;
+}
+
+.slide {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Positioning each face */
+.slide1 {
+  transform: rotateY(90deg) translateZ(150px);
+}
+.slide2{
+  transform: rotateY(90deg) translateZ(150px);
+}
+.slide3 {
+  transform: rotateY(180deg) translateZ(150px);
+}
+.face4 {
+  transform: rotateY(270deg) translateZ(150px);
+}
+
+/* Animation */
+@keyframes rotate {
+  from {
+    transform: rotateY(0deg);
+  }
+  to {
+    transform: rotateY(360deg);
+  }
+}
